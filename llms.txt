@@ -1,0 +1,14 @@
+# Veltra Track
+
+> Real-time tracking and analytics web dashboard by Teja Priyan built as a fast, installable Progressive Web App (PWA).
+
+## Live URLs
+- [Veltra Track Dashboard](https://veltratrack.vercel.app/)
+- [Source Code (GitHub)](https://github.com/TejaPriyan/Veltra-Track)
+
+## Highlights
+- Real-time monitoring, data visualization, and telemetry tracking interface
+- Zero-dependency static HTML/CSS/JavaScript architecture with offline Service Worker support
+
+## Author
+- Teja Priyan — [GitHub](https://github.com/TejaPriyan)
